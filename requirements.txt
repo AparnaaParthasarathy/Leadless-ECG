@@ -36,3 +36,5 @@ tzdata==2026.6
 urllib3==2.8.0
 wfdb==5.0.0
 yarl==1.25.1
+
+torch==2.15.0

@@ -13,3 +13,14 @@ __pycache__/
 
 # ECG dataset (shared through Google Drive)
 data/
+# Dataset archive
+data.zip
+
+# Large classical ML model binaries
+*.joblib
+
+# Demo results
+results/Demo/
+
+# Temporary files
+*.tmp

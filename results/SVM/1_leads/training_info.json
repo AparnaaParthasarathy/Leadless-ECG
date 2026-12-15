@@ -1,0 +1,11 @@
+{
+    "model": "SVM",
+    "n_leads": 1,
+    "best_params": {
+        "svc__C": 10,
+        "svc__gamma": "scale",
+        "svc__kernel": "rbf"
+    },
+    "best_cv_macro_f1": 0.5609805846044189,
+    "training_time_seconds": 182.88450479507446
+}

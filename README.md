@@ -45,3 +45,56 @@ Leadless-ECG/
 | `preprocessing.py` | Signal preprocessing helpers |
 | `lead_config.py` | Lead selection settings |
 | `test_ecg.py` | Quick test on a single ECG record |
+
+
+## SVM Experiments
+
+### Feature Extraction
+
+Generate statistical, temporal, and frequency-domain
+features from the preprocessed ECG recordings.
+
+```bash
+python feature_extraction.py
+```
+
+### Train All SVM Configurations
+
+Train SVM classifiers using 12, 6, 3, 2, and 1 ECG leads.
+
+```bash
+bash run_svm.sh
+```
+
+To train an individual configuration:
+
+```bash
+python train_svm.py --leads 12
+```
+
+### Experimental Methodology
+
+- Linear and RBF kernels
+- Four-fold patient-separated cross-validation
+- GridSearchCV for hyperparameter tuning
+- StandardScaler within the training pipeline
+- Balanced class weights
+- Macro-F1 for model selection
+- Held-out validation dataset for performance comparison
+
+### Results
+
+Results are automatically saved under:
+
+`results/SVM/<n_leads>_leads/`
+
+Each experiment saves:
+
+- Trained model
+- Cross-validation results
+- Best hyperparameters
+- Training time
+- Evaluation metrics
+- Classification report
+- Individual predictions
+- Confusion matrix

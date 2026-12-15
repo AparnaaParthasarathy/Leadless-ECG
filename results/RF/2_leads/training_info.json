@@ -1,0 +1,11 @@
+{
+    "model": "RF",
+    "n_leads": 2,
+    "best_params": {
+        "max_depth": null,
+        "min_samples_leaf": 5,
+        "n_estimators": 100
+    },
+    "best_cv_macro_f1": 0.6027846881710691,
+    "training_time_seconds": 119.17967104911804
+}
