@@ -1,0 +1,20 @@
+{
+    "n_leads": 2,
+    "learning_rates": [
+        0.001,
+        0.0003
+    ],
+    "dropout_rates": [
+        0.3,
+        0.5
+    ],
+    "batch_size": 64,
+    "max_epochs": 30,
+    "patience": 5,
+    "weight_decay": 0.0001,
+    "random_state": 42,
+    "cv_folds": 4,
+    "training_records": 11189,
+    "device": "mps",
+    "torch_version": "2.15.0"
+}

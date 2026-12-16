@@ -1,0 +1,19 @@
+{
+    "model": "CNN",
+    "n_leads": 6,
+    "best_params": {
+        "learning_rate": 0.0003,
+        "dropout": 0.5,
+        "epochs": 15,
+        "batch_size": 64,
+        "weight_decay": 0.0001
+    },
+    "best_cv_macro_f1": 0.774723644188745,
+    "cv_std_macro_f1": 0.01002714496795708,
+    "trainable_parameters": 45283,
+    "training_time_seconds": 43.31864094734192,
+    "tuning_time_seconds": 479.95721769332886,
+    "total_experiment_time_seconds": 523.2758586406708,
+    "device": "mps",
+    "random_state": 42
+}

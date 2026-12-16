@@ -1,0 +1,14 @@
+{
+    "n_leads": 1,
+    "learning_rate": 0.001,
+    "dropout": 0.3,
+    "epochs": 8,
+    "best_cv_macro_f1": 0.6711328013212874,
+    "cv_std_macro_f1": 0.010731607344782857,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "tuned_on_leads": 1,
+    "random_state": 42,
+    "tuning_time_seconds": 424.0843050479889,
+    "session_time_seconds": 426.3569972515106
+}
