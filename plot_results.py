@@ -299,13 +299,19 @@ def plot_training_time(models):
             with open(path) as f:
                 info = json.load(f)
 
-            if "training_time_seconds" not in info:
+            if model == "CNN":
+                time_key = "total_experiment_time_seconds"
+            else:
+                time_key = "training_time_seconds"
+
+            if time_key not in info:
+                print(f"Skipping missing timing field: {path}")
                 continue
 
             leads_list.append(leads)
 
             times.append(
-                info["training_time_seconds"] / 60
+                info[time_key] / 60
             )
 
         if leads_list:
@@ -326,7 +332,7 @@ def plot_training_time(models):
         plt.close(fig)
         return
 
-    ax.set_title("Model Tuning and Training Time")
+    ax.set_title("Recorded Tuning and Final Training Time")
     ax.set_ylabel("Time (Minutes)")
 
     format_axes(ax)
