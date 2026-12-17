@@ -1,6 +1,6 @@
-# LeadLess ECG — Studying ECG Classification Using Fewer Leads
+# LeadLess ECG - Studying ECG Classification Using Fewer Leads
 
-CS6140 Machine Learning — Final Project  
+CS6140 Machine Learning: Final Project  
 Northeastern University
 
 ## 1. Project Overview
