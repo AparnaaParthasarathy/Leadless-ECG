@@ -77,34 +77,46 @@ CNN training supports CPU, CUDA and Apple Silicon MPS.
 
 ## 4. Dataset Setup
 
-The prepared dataset is approximately 2 GB and is stored separately from GitHub.
+The dataset is not included in GitHub due to its size
+(approximately 2 GB).
 
-Download it here:
+[Download the prepared dataset (data.zip)](https://drive.google.com/file/d/18bHiWZusJHllDTwESk7e4JMqvWatlMUb/view?usp=drive_link)
 
-[Download prepared dataset (data.zip)](https://drive.google.com/file/d/18bHiWZusJHllDTwESk7e4JMqvWatlMUb/view?usp=drive_link)
+### Repository Structure
 
-Extract the archive inside the project directory. The folder structure should look like this:
+After cloning the repository:
 
 ```text
 Leadless-ECG/
-├── data/
-│   ├── processed/
-│   ├── records100/
-│   └── Metadata CSV files
 ├── results/
 ├── requirements.txt
-└── Python scripts
+├── README.md
+└── Python and shell scripts
 ```
 
-Verify the prepared dataset before proceeding:
+### Adding the Dataset
+
+Download and extract `data.zip`. Place the extracted
+`data/` folder inside the cloned `Leadless-ECG/` directory.
+
+The dataset should be organized as follows:
+
+```text
+Leadless-ECG/
+└── data/
+    ├── processed/
+    ├── records100/
+    └── Metadata CSV files
+```
+
+Verify the dataset before training:
 
 ```bash
 python verify_processed.py
 ```
 
-This checks the dataset dimensions, labels, normalization and patient separation.
-
-The original preprocessing scripts are also included in the repository. Since the shared dataset is already prepared, preprocessing does not need to be repeated.
+The shared dataset is already preprocessed, so the
+preprocessing steps do not need to be repeated.
 
 ## 5. Reproducing the Experiments
 
